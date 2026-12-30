@@ -1,3 +1,5 @@
+.git
+.assetsignore
 README.md
 wrangler.jsonc
 *.pptx
